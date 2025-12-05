@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+chrome_profile/
+*/chrome_profile/
+# 如果不想上传数据文件，可以把下面这两行也加上，或者保留以便查看数据
+# *.csv
+# *.txt
