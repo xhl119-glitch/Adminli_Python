@@ -69,3 +69,14 @@
 ---
 **Author:** xhl119
 **Tech Stack:** Python, Selenium, undetected_chromedriver
+
+---
+### 🚀 Related Tool: Need Product Data? (关联工具：采集神器)
+
+**Looking to scrape prices, inventory & high-res images?**
+Check out my comprehensive automation suite for Home Depot.
+**想要批量采集价格、库存和高清原图？请查看我的自动化采集套件：**
+
+👉 **[Go to HD Scraper Automation Suite](https://github.com/xhl119-glitch/HD-Scraper-Automation-Suite)**
+
+---
